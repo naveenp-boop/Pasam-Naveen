@@ -1,4 +1,10 @@
+<div align="center">
+
+<img src="./profile-logo.svg" alt="Naveen Pasam Logo" width="128" height="128" />
+
 # Naveen Pasam
+
+**M.Tech, Computer Science & Engineering (SRM University AP)** · **Java · Spring Boot · Python · SQL**
 
 📍 Guntur, Andhra Pradesh, India · 📧 [pasamnaveen99@gmail.com](mailto:pasamnaveen99@gmail.com) · 📞 +91 6303856166
 
@@ -7,6 +13,8 @@
 ---
 
 **Jump to Section:** [Summary](#summary) · [Experience](#experience) · [Education](#education) · [Technical Skills](#technical-skills) · [Projects](#projects)
+
+</div>
 
 ---
 
