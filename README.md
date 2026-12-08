@@ -8,7 +8,7 @@
 
 📍 Guntur, Andhra Pradesh, India · 📧 [pasamnaveen99@gmail.com](mailto:pasamnaveen99@gmail.com) · 📞 +91 6303856166
 
-📄 **[View / Download Full Resume (PDF)](./Naveen_Pasam.pdf)**
+🌐 **[Visit Live Portfolio Website](https://naveenp-boop.github.io/Pasam-Naveen/)** · 📄 **[View / Download Full Resume (PDF)](./Naveen_Pasam.pdf)**
 
 ---
 
