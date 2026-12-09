@@ -53,6 +53,7 @@ Adaptable Computer Science postgraduate (M.Tech) with strong proficiency in Pyth
 | **Languages** | Java, Python, SQL |
 | **Backend** | Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST APIs |
 | **Databases** | MySQL, SQLite, DBMS, SQL Querying |
+| **Cloud & DevOps** | Docker, AWS Cloud |
 | **Tools** | Git, GitHub, JIRA, Postman, Android Studio, Qt Creator |
 | **Concepts** | OOP, Object-Oriented Design, DBMS, Agile Development |
 
